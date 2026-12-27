@@ -1,0 +1,353 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>三维高度核查 · 上海 80 家综合体</title><style>
+*{box-sizing:border-box}body{margin:0;background:#111f28;color:#dcebf2;font:14px/1.65 "Segoe UI","Microsoft YaHei",sans-serif}
+main{max-width:1700px;margin:auto;padding:28px 3.5vw 16px;height:100dvh;display:flex;flex-direction:column;gap:16px}
+header,nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header a,nav input{margin-left:auto}h1{font-size:25px;margin:0;letter-spacing:1px}
+a{text-decoration:none;color:#8fe5c6}a:hover{text-decoration:underline}small,p{display:block;color:#99b1be;margin:3px 0 0;font-size:12px}header p{font-size:14px}
+button,input,select{font:inherit;background:#172e39;border:1px solid #435969;border-radius:5px;padding:7px 13px;color:#dbe9ed}
+button,select{cursor:pointer}button:hover,button[aria-pressed=true]{background:#28514f;border-color:#65c4a6;color:#b8ffe4}input{width:210px}#n{min-width:60px;text-align:right;color:#95b9c5}
+section{overflow:auto;min-height:125px;flex:1;border-top:1px solid #41616b;border-bottom:1px solid #395260;scrollbar-color:#436070 #10202a}
+table{border-collapse:separate;border-spacing:0;width:100%;min-width:960px;font-variant-numeric:tabular-nums}
+td,th{padding:13px 11px;text-align:right;border-bottom:1px solid #30434d;white-space:nowrap}
+th{z-index:2;position:sticky;top:0;background:#203742;color:#c9e0e7;font-size:13px}td:first-child,th:first-child,td:last-child,th:last-child,td:nth-child(2),th:nth-child(2){text-align:left}
+td:first-child{max-width:225px;white-space:normal}td:first-child a{font-weight:600}td.reason{min-width:260px;white-space:normal;font-size:13px}
+td span{display:inline-block;padding:2px 8px;color:#adc1c8;border:1px solid #46616d;border-radius:4px;font-size:12px}
+.level span,.level td:nth-child(6){color:#ffb579}.level span{border-color:#8e6950;background:#352d27}.plain span,.level td:nth-child(7){color:#add1fe}.plain span{color:#8ce7c4;border-color:#487867}td:first-child{min-width:150px}nav{gap:7px}nav button,nav input,nav select{font-size:13px}td,th{padding:11px 9px}td.reason{min-width:280px}
+tr:hover td,tr:target td{background:#213844}tr:target td:first-child{border-left:3px solid #80debf}tr{scroll-margin-top:54px}
+footer{font-size:12px;color:#99b1be}summary{cursor:pointer;color:#b5d6d9}strong{color:white}
+@media(max-width:850px){main{padding:14px;gap:10px}h1{font-size:18px}header p{font-size:12px}nav{gap:5px}nav input{margin:0}button,input,select{padding:4px 6px;font-size:12px}td,th{padding:9px 7px}header a{display:none}}
+@media print{main,section{height:auto;overflow:visible}body,td,th,a,small,p,strong{color:black!important;background:white!important}nav{display:none}tr{break-inside:avoid}}
+</style></head>
+<body><main>
+<header><div><h1>三维高度复核　/　上海 80 家综合体</h1>
+<p>按实际绘制的最高楼板比对 BC 表。上版有 7 家偏低，本版补齐 5 家，另 2 家的参照楼在项目界外。单位为米。</p></div>
+<a href="三维高度核查.csv" download>项目表 ↓</a><a href="三维分片核查.csv" download>体块明细 ↓</a><a href="index.html">地图 ↗</a></header>
+<nav><button data-mode="all" aria-pressed="true">全部 80</button><button data-mode="diff">上版有偏差 7</button><button data-mode="level">界外参照 2</button><button data-mode="plain">界内一致 78</button><button data-mode="fill">补绘分片 47</button><button data-mode="hold">含占位 13</button>
+<input type="search" aria-label="查找项目" placeholder="项目名称或编号"><select aria-label="排序"><option value="default">差异优先</option><option value="gap">原偏差降序</option><option value="add">补绘数降序</option><option value="h">统计高度降序</option></select><span id="n" aria-live="polite">80 家</span></nav>
+<section><table><thead><tr><th>项目 / BC 表位置</th><th>复核结果</th><th>表高</th><th>上版界内</th><th>本版界内</th><th>差值</th><th>界外参照</th><th>界内 / 补绘片</th><th>判断依据与待核事项</th></tr></thead><tbody><tr id="WS_3402" class="level" data-gap="31.5" data-h="49.5" data-add="0">
+ <td><a href="index.html#id=WS_3402&amp;view=height">上海联洋广场 ↗</a><small>WS_3402　·　AR65</small></td>
+ <td><span>界外参照</span></td><td>49.5</td><td>18</td><td><strong>18</strong></td><td>31.5</td><td>49.5</td>
+ <td>2 / 0<small></small></td>
+ <td class="reason">师门原表注明 11 层酒店不在项目边界内。B01、B02 各 4 层。西侧 G515972 距宜必思酒店点约 6 米，作为界外酒店候选，归属待核。<small>师门塔楼层原文（参照） 11 层　·　G515972　·　机器学习 B5 为 33 m</small><small><a target="_blank" rel="noopener noreferrer" href="https://sh.sohu.com/20081218/n261295647.shtml">项目组成 ↗</a>　<a target="_blank" rel="noopener noreferrer" href="https://www.renrendoc.com/paper/131302695.html">酒店楼层 ↗</a></small></td></tr><tr id="WS_25846" class="level" data-gap="13.5" data-h="36" data-add="0">
+ <td><a href="index.html#id=WS_25846&amp;view=height">上海莘庄维璟印象城 ↗</a><small>WS_25846　·　AR22</small></td>
+ <td><span>界外参照</span></td><td>36</td><td>22.5</td><td><strong>22.5</strong></td><td>13.5</td><td>36</td>
+ <td>1 / 0<small></small></td>
+ <td class="reason">师门原表注明商场无塔楼。界内 B01 沿用 5 层。西南侧维璟中心 A 栋楼宇点落入 G161744，公开资料列地上 8 层。仅作表高的界外参照，是否为原表对象待核。<small>师门塔楼层原文（参照） 8 层　·　G161744　·　机器学习 B5 为 24 m</small><small><a target="_blank" rel="noopener noreferrer" href="https://www.colliers.com.cn/zh-cn/news/20260703weijing">维璟中心 A 栋 ↗</a>　<a target="_blank" rel="noopener noreferrer" href="https://sh.esf.fang.com/loupan/office/1210191562.htm">商场楼层 ↗</a></small></td></tr><tr id="WS_28428" class="plain fill" data-gap="103.5" data-h="121.5" data-add="9">
+ <td><a href="index.html#id=WS_28428&amp;view=height">上海奉贤宝龙广场 ↗</a><small>WS_28428　·　AR29</small></td>
+ <td><span>已补高</span></td><td>121.5</td><td>18</td><td><strong>121.5</strong></td><td>0</td><td>—</td>
+ <td>11 / 9<small></small></td>
+ <td class="reason">2 号办公楼入口在环城东路站 3 号口西侧，临航南公路。按公开标准层约 1,742 ㎡在 B01 西北侧拟合示意轮廓，共用 4 层裙房。公开资料约 99.8 米，课程表按 27 层估为 121.5 米，两种口径有差异。其余分栋待核。 缺逐栋记录的分片按裙房或低区示意。<small>师门塔楼层原文（参照） 27 层　·　示意2号楼　·　机器学习 B5 为 81 m</small><small><a target="_blank" rel="noopener noreferrer" href="https://jpg.zfcg.sh.gov.cn/sh-gov-open-doc/1108QZ/4d4f314c-ba24-49d4-8a2d-9da47fed7dc6.pdf#page=4">办公楼入口 ↗</a>　<a target="_blank" rel="noopener noreferrer" href="https://www.biwuke.com/Loupan/loupanxcnei/429.html">办公楼层与面积 ↗</a></small></td></tr><tr id="WS_30001" class="plain fill" data-gap="81" data-h="99" data-add="4">
+ <td><a href="index.html#id=WS_30001&amp;view=height">上海连城商业广场 ↗</a><small>WS_30001　·　AR35</small></td>
+ <td><span>已补高</span></td><td>99</td><td>18</td><td><strong>99</strong></td><td>0</td><td>—</td>
+ <td>5 / 4<small></small></td>
+ <td class="reason">1、2、3 号楼门点与南、北、西楼方位匹配。B04、B05、B03 分别按 22、16、19 层估高。规划资料记南楼 79.8 米，课程表按 22 层估为 99 米。 缺逐栋记录的分片按裙房或低区示意。<small>师门塔楼层原文（参照） 22 层　·　B04　·　机器学习 B5 为 66 m</small><small><a target="_blank" rel="noopener noreferrer" href="https://sh.jiwu.com/loupan/192236.html">分栋楼层 ↗</a></small></td></tr><tr id="WS_73246" class="plain fill hold" data-gap="49.5" data-h="67.5" data-add="6">
+ <td><a href="index.html#id=WS_73246&amp;view=height">上海吉宝绿地缤纷城 ↗</a><small>WS_73246　·　AR78</small></td>
+ <td><span>已补高</span></td><td>67.5</td><td>18</td><td><strong>67.5</strong></td><td>0</td><td>—</td>
+ <td>7 / 6<small>1 片占位</small></td>
+ <td class="reason">好世广场天马晶座的楼宇点及商住面中心均落在 B03。公开楼宇资料列 15 层，按课程表展示。其他房源记录层数有冲突，楼栋归属及用途待核。 缺逐栋记录的分片按裙房或低区示意。 1 片仅作单层占位。<small>师门塔楼层原文（参照） 15 层　·　B03　·　机器学习 B5 为 45 m</small><small><a target="_blank" rel="noopener noreferrer" href="https://www.5sw.com/show/office/13883.html">天马晶座资料 ↗</a></small></td></tr><tr id="WS_23321" class="plain fill" data-gap="45" data-h="63" data-add="9">
+ <td><a href="index.html#id=WS_23321&amp;view=height">上海中冶祥腾城市广场 ↗</a><small>WS_23321　·　AR21</small></td>
+ <td><span>已补高</span></td><td>63</td><td>18</td><td><strong>63</strong></td><td>0</td><td>—</td>
+ <td>10 / 9<small></small></td>
+ <td class="reason">组内记 4 座、14 层。B05 靠近菁英逸品楼宇点，按 B03、B05、B06、B07 四个独立候选展示同层方案。原码重复，位置及逐栋层数待核。 缺逐栋记录的分片按裙房或低区示意。<small>师门塔楼层原文（参照） 14 层　·　B03 B05 B06 B07　·　机器学习 B5 为 42 m</small></td></tr><tr id="WS_31395" class="plain fill hold" data-gap="9" data-h="36" data-add="19">
+ <td><a href="index.html#id=WS_31395&amp;view=height">龙湖上海虹桥天街 ↗</a><small>WS_31395　·　AR38</small></td>
+ <td><span>已补高</span></td><td>36</td><td>27</td><td><strong>36</strong></td><td>0</td><td>—</td>
+ <td>20 / 19<small>3 片占位</small></td>
+ <td class="reason">南区四栋办公楼资料为地上 8 层。结合办公候选轮廓，将 B09、B10、B12、B13 按 8 层表现。其他楼栋的功能与实际层数仍需核对。 缺逐栋记录的分片按裙房或低区示意。 3 片仅作单层占位。<small>师门塔楼层原文（参照） 8 层　·　B09 B10 B12 B13　·　机器学习 B5 为 24 m</small><small><a target="_blank" rel="noopener noreferrer" href="https://www.lezubangong.com/news/2312.html">南区楼层 ↗</a></small></td></tr><tr id="WS_28809" class="plain fill" data-gap="0.0" data-h="49.5" data-add="19">
+ <td><a href="index.html#id=WS_28809&amp;view=height">上海七宝宝龙城 ↗</a><small>WS_28809　·　AR32</small></td>
+ <td><span>一致</span></td><td>49.5</td><td>49.5</td><td><strong>49.5</strong></td><td>0</td><td>—</td>
+ <td>23 / 19<small></small></td>
+ <td class="reason">T3 楼宇点距 B11 约 6 米，公开介绍该办公楼为 11 层。仅展示这一候选，暂不推定其他楼等高。 缺逐栋记录的分片按裙房或低区示意。<small>师门塔楼层原文（参照） 11 层　·　B11　·　机器学习 B5 为 33 m</small><small><a target="_blank" rel="noopener noreferrer" href="https://www.biwuke.com/fangxunnei/1402.html">T3 资料 ↗</a></small></td></tr><tr id="WS_68405" class="plain fill" data-gap="0.0" data-h="13.5" data-add="13">
+ <td><a href="index.html#id=WS_68405&amp;view=height">上海融创精彩天地（浦兴店） ↗</a><small>WS_68405　·　AR77</small></td>
+ <td><span>一致</span></td><td>13.5</td><td>13.5</td><td><strong>13.5</strong></td><td>0</td><td>—</td>
+ <td>16 / 13<small></small></td>
+ <td class="reason">分片最高值与项目表一致，保留原分片。 缺逐栋记录的分片按裙房或低区示意。<small>专项假设层 3 层（B03）　·　B03 B09 B12　·　机器学习 B5 为 9 m</small></td></tr><tr id="WS_31405" class="plain fill hold" data-gap="0" data-h="36" data-add="12">
+ <td><a href="index.html#id=WS_31405&amp;view=height">上海爱琴海购物中心 ↗</a><small>WS_31405　·　AR40</small></td>
+ <td><span>一致</span></td><td>36</td><td>36</td><td><strong>36</strong></td><td>0</td><td>—</td>
+ <td>13 / 12<small>1 片占位</small></td>
+ <td class="reason">组内记 6 座办公体块。六个带内院的分片按组内 8 层示意。其余缺层数分片按裙房或低区参考。 缺逐栋记录的分片按裙房或低区示意。 1 片仅作单层占位。<small>甲/乙层数（选片） 8 层（B01）　·　B01　·　机器学习 B5 为 24 m</small></td></tr><tr id="WS_13681" class="plain fill" data-gap="0.0" data-h="49.5" data-add="10">
+ <td><a href="index.html#id=WS_13681&amp;view=height">上海长泰广场 ↗</a><small>WS_13681　·　AR10</small></td>
+ <td><span>一致</span></td><td>49.5</td><td>49.5</td><td><strong>49.5</strong></td><td>0</td><td>—</td>
+ <td>15 / 10<small></small></td>
+ <td class="reason">分片最高值与项目表一致，保留原分片。 缺逐栋记录的分片按裙房或低区示意。<small>专项假设层 11 层（B05）　·　B05 B06 B07 B11 B12　·　机器学习 B5 为 33 m</small></td></tr><tr id="WS_66443" class="plain fill" data-gap="0.0" data-h="40.5" data-add="10">
+ <td><a href="index.html#id=WS_66443&amp;view=height">上海星光天地 ↗</a><small>WS_66443　·　AR76</small></td>
+ <td><span>一致</span></td><td>40.5</td><td>40.5</td><td><strong>40.5</strong></td><td>0</td><td>—</td>
+ <td>11 / 10<small></small></td>
+ <td class="reason">组内列 10 栋、5 至 7 层。缺逐片楼层的 10 片用区间下限示意，原可核分片的最高值保留。<small>专项假设层 9 层（B01）　·　B01　·　机器学习 B5 为 27 m</small></td></tr><tr id="WS_29230" class="plain fill" data-gap="0.0" data-h="103.5" data-add="8">
+ <td><a href="index.html#id=WS_29230&amp;view=height">上海青浦宝龙广场 ↗</a><small>WS_29230　·　AR33</small></td>
+ <td><span>一致</span></td><td>103.5</td><td>103.5</td><td><strong>103.5</strong></td><td>0</td><td>—</td>
+ <td>11 / 8<small></small></td>
+ <td class="reason">宝龙中心 A 座点距 B03 约 1 米，B 座点在 B07 内。按办公资料的 23 层及 22 层示意，未推断其他公寓层数。 缺逐栋记录的分片按裙房或低区示意。<small>师门塔楼层原文（参照） 23 层　·　B03 B07　·　机器学习 B5 为 69 m</small><small><a target="_blank" rel="noopener noreferrer" href="https://www.urlou.com/news/show-8976.html">分栋资料 ↗</a></small></td></tr><tr id="WS_1299" class="plain fill" data-gap="0" data-h="45" data-add="8">
+ <td><a href="index.html#id=WS_1299&amp;view=height">上海金桥国际商业广场 ↗</a><small>WS_1299　·　AR7</small></td>
+ <td><span>一致</span></td><td>45</td><td>45</td><td><strong>45</strong></td><td>0</td><td>—</td>
+ <td>13 / 8<small></small></td>
+ <td class="reason">B09 与 GDB 中较高候选的交并比约 74%，仅作位置参考。 缺逐栋记录的分片按裙房或低区示意。<small>师门塔楼层原文（参照） 10 层　·　B09　·　机器学习 B5 为 30 m</small></td></tr><tr id="WS_31562" class="plain fill" data-gap="0" data-h="63" data-add="7">
+ <td><a href="index.html#id=WS_31562&amp;view=height">上海百联中环购物广场 ↗</a><small>WS_31562　·　AR49</small></td>
+ <td><span>一致</span></td><td>63</td><td>63</td><td><strong>63</strong></td><td>0</td><td>—</td>
+ <td>11 / 7<small></small></td>
+ <td class="reason">组内记录 6 座，但没有分栋层数。保留 G639160，补入 B01 上的另两处高区候选，按项目层数示意。其他楼栋待核。 缺逐栋记录的分片按裙房或低区示意。<small>师门塔楼层原文（参照） 14 层　·　G639160　·　机器学习 B5 为 42 m</small></td></tr><tr id="WS_32304" class="plain fill" data-gap="0" data-h="117" data-add="6">
+ <td><a href="index.html#id=WS_32304&amp;view=height">上海阳光天地（唐镇店） ↗</a><small>WS_32304　·　AR60</small></td>
+ <td><span>一致</span></td><td>117</td><td>117</td><td><strong>117</strong></td><td>0</td><td>—</td>
+ <td>8 / 6<small></small></td>
+ <td class="reason">B05 与 GDB 高层候选交并比约 90%。项目存在其他候选，归属待核。 缺逐栋记录的分片按裙房或低区示意。<small>师门塔楼层原文（参照） 26 层　·　B05　·　机器学习 B5 为 78 m</small></td></tr><tr id="WS_8023" class="plain fill hold" data-gap="0.0" data-h="193.5" data-add="4">
+ <td><a href="index.html#id=WS_8023&amp;view=height">上海浦东嘉里城 ↗</a><small>WS_8023　·　AR81</small></td>
+ <td><span>一致</span></td><td>193.5</td><td>193.5</td><td><strong>193.5</strong></td><td>0</td><td>—</td>
+ <td>11 / 4<small>3 片占位</small></td>
+ <td class="reason">分片最高值与项目表一致，保留原分片。 缺逐栋记录的分片按裙房或低区示意。 3 片仅作单层占位。<small>助教层数（建筑1203） 43 层（B04）　·　B04　·　机器学习 B5 为 129 m</small></td></tr><tr id="WS_12914" class="plain fill" data-gap="0" data-h="81" data-add="4">
+ <td><a href="index.html#id=WS_12914&amp;view=height">上海森宏购物广场 ↗</a><small>WS_12914　·　AR6</small></td>
+ <td><span>一致</span></td><td>81</td><td>81</td><td><strong>81</strong></td><td>0</td><td>—</td>
+ <td>6 / 4<small></small></td>
+ <td class="reason">B04、B05 均有高层迹象。B04 与 GDB 较高候选重叠，暂作代表，另一座高度未知。 缺逐栋记录的分片按裙房或低区示意。<small>师门塔楼层原文（参照） 18 层　·　B04　·　机器学习 B5 为 54 m</small></td></tr><tr id="WS_21526" class="plain fill" data-gap="0" data-h="72" data-add="4">
+ <td><a href="index.html#id=WS_21526&amp;view=height">上海莲花国际广场 ↗</a><small>WS_21526　·　AR17</small></td>
+ <td><span>一致</span></td><td>72</td><td>72</td><td><strong>72</strong></td><td>0</td><td>—</td>
+ <td>6 / 4<small></small></td>
+ <td class="reason">师门记 3 座办公塔楼，其中一座未标层数。B02、B03、B04 按项目 16 层作同层候选，具体栋号与分栋层数待核。 缺逐栋记录的分片按裙房或低区示意。<small>师门塔楼层原文（参照） 16 层　·　B02　·　机器学习 B5 为 48 m</small></td></tr><tr id="WS_21533" class="plain fill" data-gap="0" data-h="72" data-add="4">
+ <td><a href="index.html#id=WS_21533&amp;view=height">上海近铁城市广场 ↗</a><small>WS_21533　·　AR18</small></td>
+ <td><span>一致</span></td><td>72</td><td>72</td><td><strong>72</strong></td><td>0</td><td>—</td>
+ <td>7 / 4<small></small></td>
+ <td class="reason">写字楼点在北侧，B02 为原办公示意。另结合独立轮廓 G194517 展示第二座候选。组内仅记 16 层，逐栋层数待核。 缺逐栋记录的分片按裙房或低区示意。<small>师门塔楼层原文（参照） 16 层　·　B02　·　机器学习 B5 为 48 m</small><small><a target="_blank" rel="noopener noreferrer" href="https://www.shjintiechengshiguangchang.cn/">办公楼资料 ↗</a></small></td></tr><tr id="WS_13227" class="plain fill" data-gap="0.0" data-h="49.5" data-add="4">
+ <td><a href="index.html#id=WS_13227&amp;view=height">上海贝尚坊 ↗</a><small>WS_13227　·　AR9</small></td>
+ <td><span>一致</span></td><td>49.5</td><td>49.5</td><td><strong>49.5</strong></td><td>0</td><td>—</td>
+ <td>6 / 4<small></small></td>
+ <td class="reason">B06 与 GDB 较高候选相交，且其原始楼层编码区别于其他分片。两套边界有偏移。 缺逐栋记录的分片按裙房或低区示意。<small>师门塔楼层原文（参照） 11 层　·　B06　·　机器学习 B5 为 33 m</small></td></tr><tr id="WS_22425" class="plain fill" data-gap="0.0" data-h="22.5" data-add="4">
+ <td><a href="index.html#id=WS_22425&amp;view=height">上海汇智国际商业中心 ↗</a><small>WS_22425　·　AR19</small></td>
+ <td><span>一致</span></td><td>22.5</td><td>22.5</td><td><strong>22.5</strong></td><td>0</td><td>—</td>
+ <td>5 / 4<small></small></td>
+ <td class="reason">分片最高值与项目表一致，保留原分片。 缺逐栋记录的分片按裙房或低区示意。<small>甲/乙层数（选片） 5 层（B01）　·　B01　·　机器学习 B5 为 15 m</small></td></tr><tr id="WS_31472" class="plain fill" data-gap="0.0" data-h="13.5" data-add="4">
+ <td><a href="index.html#id=WS_31472&amp;view=height">上海世博源 ↗</a><small>WS_31472　·　AR44</small></td>
+ <td><span>一致</span></td><td>13.5</td><td>13.5</td><td><strong>13.5</strong></td><td>0</td><td>—</td>
+ <td>8 / 4<small></small></td>
+ <td class="reason">分片最高值与项目表一致，保留原分片。 缺逐栋记录的分片按裙房或低区示意。<small>助教层数（建筑1203） 3 层（B02）　·　B02　·　机器学习 B5 为 9 m</small></td></tr><tr id="WS_31467" class="plain fill" data-gap="0.0" data-h="175.5" data-add="3">
+ <td><a href="index.html#id=WS_31467&amp;view=height">上海世纪汇广场 ↗</a><small>WS_31467　·　AR42</small></td>
+ <td><span>一致</span></td><td>175.5</td><td>175.5</td><td><strong>175.5</strong></td><td>0</td><td>—</td>
+ <td>7 / 3<small></small></td>
+ <td class="reason">二座、一座楼宇点分别落在 B02、B03 内，按双塔展示。公开介绍为 38 层，课程表按 39 层估高，两者待核。 缺逐栋记录的分片按裙房或低区示意。<small>师门塔楼层原文（参照） 39 层　·　B02 B03　·　机器学习 B5 为 117 m</small><small><a target="_blank" rel="noopener noreferrer" href="https://www.shijihuiguangchang.cn/">双塔资料 ↗</a></small></td></tr><tr id="WS_17358" class="plain fill" data-gap="0.0" data-h="67.5" data-add="3">
+ <td><a href="index.html#id=WS_17358&amp;view=height">上海龙盛国际商业广场 ↗</a><small>WS_17358　·　AR13</small></td>
+ <td><span>一致</span></td><td>67.5</td><td>67.5</td><td><strong>67.5</strong></td><td>0</td><td>—</td>
+ <td>4 / 3<small></small></td>
+ <td class="reason">原补充轮廓 G765640 与分片位置偏移。组内与开发方资料均指向三座塔楼。本版使用原 B02、B03、B04 及项目 15 层作同层体量示意，分栋层数待核。<small>师门塔楼层原文（参照） 15 层　·　B02 B03 B04　·　机器学习 B5 为 45 m</small><small><a target="_blank" rel="noopener noreferrer" href="https://www.longsheng.com/estate">开发方项目简介 ↗</a></small></td></tr><tr id="WS_51573" class="plain fill" data-gap="0" data-h="18" data-add="3">
+ <td><a href="index.html#id=WS_51573&amp;view=height">上海金桥大拇指广场 ↗</a><small>WS_51573　·　AR71</small></td>
+ <td><span>一致</span></td><td>18</td><td>18</td><td><strong>18</strong></td><td>0</td><td>—</td>
+ <td>4 / 3<small></small></td>
+ <td class="reason">分片最高值与项目表一致，保留原分片。 缺逐栋记录的分片按裙房或低区示意。<small>专项假设层 4 层（B01）　·　B01　·　机器学习 B5 为 12 m</small></td></tr><tr id="WS_31473" class="plain fill" data-gap="0.0" data-h="265.5" data-add="2">
+ <td><a href="index.html#id=WS_31473&amp;view=height">上海静安嘉里中心 ↗</a><small>WS_31473　·　AR45</small></td>
+ <td><span>一致</span></td><td>265.5</td><td>265.5</td><td><strong>265.5</strong></td><td>0</td><td>—</td>
+ <td>23 / 2<small></small></td>
+ <td class="reason">分片最高值与项目表一致，保留原分片。 缺逐栋记录的分片按裙房或低区示意。<small>助教层数（建筑1203） 59 层（B06）　·　B06　·　机器学习 B5 为 177 m</small></td></tr><tr id="WS_2263" class="plain fill hold" data-gap="0.0" data-h="121.5" data-add="2">
+ <td><a href="index.html#id=WS_2263&amp;view=height">上海周浦万达广场 ↗</a><small>WS_2263　·　AR20</small></td>
+ <td><span>一致</span></td><td>121.5</td><td>121.5</td><td><strong>121.5</strong></td><td>0</td><td>—</td>
+ <td>5 / 2<small>1 片占位</small></td>
+ <td class="reason">原来仅显示三栋高层。B01 按师门裙房 5 层补建，基底面积沿用原表。 缺逐栋记录的分片按裙房或低区示意。 1 片仅作单层占位。<small>甲/乙层数（选片） 27 层（B02）　·　B02 B03 B04　·　机器学习 B5 为 81 m</small></td></tr><tr id="WS_26128" class="plain fill" data-gap="0.0" data-h="103.5" data-add="2">
+ <td><a href="index.html#id=WS_26128&amp;view=height">上海协信星光广场 ↗</a><small>WS_26128　·　AR25</small></td>
+ <td><span>一致</span></td><td>103.5</td><td>103.5</td><td><strong>103.5</strong></td><td>0</td><td>—</td>
+ <td>23 / 2<small></small></td>
+ <td class="reason">分片最高值与项目表一致，保留原分片。 缺逐栋记录的分片按裙房或低区示意。<small>助教层数（建筑1203） 23 层（B04）　·　B04 B05　·　机器学习 B5 为 69 m</small></td></tr><tr id="WS_76866" class="plain fill hold" data-gap="0" data-h="99" data-add="2">
+ <td><a href="index.html#id=WS_76866&amp;view=height">上海平高广场 ↗</a><small>WS_76866　·　AR80</small></td>
+ <td><span>一致</span></td><td>99</td><td>99</td><td><strong>99</strong></td><td>0</td><td>—</td>
+ <td>4 / 2<small>1 片占位</small></td>
+ <td class="reason">较高候选跨 B01、B02，与两片均有偏移。采用其独立轮廓作示意。 缺逐栋记录的分片按裙房或低区示意。 1 片仅作单层占位。<small>师门塔楼层原文（参照） 22 层　·　G46597　·　机器学习 B5 为 66 m</small></td></tr><tr id="WS_31580" class="plain fill" data-gap="0" data-h="54" data-add="2">
+ <td><a href="index.html#id=WS_31580&amp;view=height">上海亚新生活广场 ↗</a><small>WS_31580　·　AR50</small></td>
+ <td><span>一致</span></td><td>54</td><td>54</td><td><strong>54</strong></td><td>0</td><td>—</td>
+ <td>4 / 2<small></small></td>
+ <td class="reason">分片最高值与项目表一致，保留原分片。 缺逐栋记录的分片按裙房或低区示意。<small>助教层数（建筑1203） 12 层（B02）　·　B02　·　机器学习 B5 为 36 m</small></td></tr><tr id="WS_32147" class="plain fill hold" data-gap="0.0" data-h="49.5" data-add="2">
+ <td><a href="index.html#id=WS_32147&amp;view=height">上海紫荆广场 ↗</a><small>WS_32147　·　AR58</small></td>
+ <td><span>一致</span></td><td>49.5</td><td>49.5</td><td><strong>49.5</strong></td><td>0</td><td>—</td>
+ <td>6 / 2<small>2 片占位</small></td>
+ <td class="reason">分片最高值与项目表一致，保留原分片。 缺逐栋记录的分片按裙房或低区示意。 2 片仅作单层占位。<small>助教层数（建筑1203） 11 层（B02）　·　B01 B02　·　机器学习 B5 为 33 m</small></td></tr><tr id="WS_28626" class="plain fill" data-gap="0.0" data-h="40.5" data-add="2">
+ <td><a href="index.html#id=WS_28626&amp;view=height">上海徐汇日月光中心 ↗</a><small>WS_28626　·　AR31</small></td>
+ <td><span>一致</span></td><td>40.5</td><td>40.5</td><td><strong>40.5</strong></td><td>0</td><td>—</td>
+ <td>3 / 2<small></small></td>
+ <td class="reason">分片最高值与项目表一致，保留原分片。 缺逐栋记录的分片按裙房或低区示意。<small>助教层数（建筑1203） 9 层（B01）　·　B01　·　机器学习 B5 为 27 m</small></td></tr><tr id="WS_269" class="plain fill hold" data-gap="0.0" data-h="22.5" data-add="2">
+ <td><a href="index.html#id=WS_269&amp;view=height">上海百联西郊购物中心 ↗</a><small>WS_269　·　AR27</small></td>
+ <td><span>一致</span></td><td>22.5</td><td>22.5</td><td><strong>22.5</strong></td><td>0</td><td>—</td>
+ <td>3 / 2<small>1 片占位</small></td>
+ <td class="reason">分片最高值与项目表一致，保留原分片。 缺逐栋记录的分片按裙房或低区示意。 1 片仅作单层占位。<small>甲/乙层数（选片） 5 层（B01）　·　B01　·　机器学习 B5 为 15 m</small></td></tr><tr id="WS_10343" class="plain fill" data-gap="0" data-h="492" data-add="1">
+ <td><a href="index.html#id=WS_10343&amp;view=height">上海环球金融中心 ↗</a><small>WS_10343　·　AR3</small></td>
+ <td><span>一致</span></td><td>492</td><td>492</td><td><strong>492</strong></td><td>0</td><td>—</td>
+ <td>4 / 1<small></small></td>
+ <td class="reason">补充轮廓约 89% 落入 B01，与柏悦酒店点位相符。官网为地上 101 层，另有地下 3 层。按公开形态简化收分和顶部开口。示意轮廓对齐 B01，塔身从 13.5 米的共用基座起绘。 缺逐栋记录的分片按裙房或低区示意。<small>包内资料约 492 米　·　B0610570　·　机器学习 B5 为 312 m</small><small><a target="_blank" rel="noopener noreferrer" href="https://www.swfc-shanghai.com/about_intro.php?l=en">项目官网 ↗</a>　<a target="_blank" rel="noopener noreferrer" href="https://www.kpf.com/project/shanghai-world-financial-center">设计方 KPF ↗</a>　<a target="_blank" rel="noopener noreferrer" href="https://www.swfc-shanghai.com/pdf/swfc_project_brochure_cn.pdf#page=6">观光厅及实景 ↗</a></small></td></tr><tr id="WS_31392" class="plain fill" data-gap="0" data-h="306" data-add="1">
+ <td><a href="index.html#id=WS_31392&amp;view=height">上海白玉兰广场 ↗</a><small>WS_31392　·　AR36</small></td>
+ <td><span>一致</span></td><td>306</td><td>306</td><td><strong>306</strong></td><td>0</td><td>—</td>
+ <td>7 / 1<small></small></td>
+ <td class="reason">分片最高值与项目表一致，保留原分片。 缺逐栋记录的分片按裙房或低区示意。<small>助教层数（建筑1203） 68 层（B05）　·　B05　·　机器学习 B5 为 204 m</small></td></tr><tr id="WS_19461" class="plain fill" data-gap="0" data-h="234" data-add="1">
+ <td><a href="index.html#id=WS_19461&amp;view=height">上海环球港 ↗</a><small>WS_19461　·　AR14</small></td>
+ <td><span>一致</span></td><td>234</td><td>234</td><td><strong>234</strong></td><td>0</td><td>—</td>
+ <td>4 / 1<small></small></td>
+ <td class="reason">北塔沿用 B02 和 BC 表最高值 234 米。按 A 座、凯悦酒店点位和北塔平面平移拟合南塔，南塔按公开 45 层示意。双塔高度与公开资料有出入，未改课程统计。另有 0.0017 ㎡ 边界碎片不建模。 缺逐栋记录的分片按裙房或低区示意。<small>按 52 层估算，原表 60 米待核　·　B02　·　机器学习 B5 为 156 m</small><small><a target="_blank" rel="noopener noreferrer" href="https://www.shpt.gov.cn/yshj-gdly/20220630/845399.html">普陀区政府 ↗</a>　<a target="_blank" rel="noopener noreferrer" href="https://www.biwuke.com/hqg/zixuninfo/73.html">南北塔分区 ↗</a></small></td></tr><tr id="WS_168" class="plain fill hold" data-gap="0" data-h="207" data-add="1">
+ <td><a href="index.html#id=WS_168&amp;view=height">上海来福士广场 ↗</a><small>WS_168　·　AR12</small></td>
+ <td><span>一致</span></td><td>207</td><td>207</td><td><strong>207</strong></td><td>0</td><td>—</td>
+ <td>3 / 1<small>1 片占位</small></td>
+ <td class="reason">B02 已记录 45 层，是唯一高层分片。展示采用项目 46 层估值，保留两项记录供核对。 缺逐栋记录的分片按裙房或低区示意。 1 片仅作单层占位。<small>师门塔楼层原文（参照） 46 层　·　B02　·　机器学习 B5 为 138 m</small></td></tr><tr id="WS_74739" class="plain fill" data-gap="0" data-h="189" data-add="1">
+ <td><a href="index.html#id=WS_74739&amp;view=height">上海兆丰广场 ↗</a><small>WS_74739　·　AR79</small></td>
+ <td><span>一致</span></td><td>189</td><td>189</td><td><strong>189</strong></td><td>0</td><td>—</td>
+ <td>5 / 1<small></small></td>
+ <td class="reason">B03 原为 40 层，高于 B02 的 39 层，暂按 42 层作最高栋示意。 缺逐栋记录的分片按裙房或低区示意。<small>师门塔楼层原文（参照） 42 层　·　B03　·　机器学习 B5 为 126 m</small></td></tr><tr id="WS_31476" class="plain fill hold" data-gap="0" data-h="162" data-add="1">
+ <td><a href="index.html#id=WS_31476&amp;view=height">上海虹桥南丰城 ↗</a><small>WS_31476　·　AR46</small></td>
+ <td><span>一致</span></td><td>162</td><td>162</td><td><strong>162</strong></td><td>0</td><td>—</td>
+ <td>17 / 1<small>1 片占位</small></td>
+ <td class="reason">分片最高值与项目表一致，保留原分片。 缺逐栋记录的分片按裙房或低区示意。 1 片仅作单层占位。<small>助教层数（建筑1203） 36 层（B03）　·　B03　·　机器学习 B5 为 108 m</small></td></tr><tr id="WS_31535" class="plain fill" data-gap="0" data-h="144" data-add="1">
+ <td><a href="index.html#id=WS_31535&amp;view=height">上海凯德虹口商业中心 ↗</a><small>WS_31535　·　AR48</small></td>
+ <td><span>一致</span></td><td>144</td><td>144</td><td><strong>144</strong></td><td>0</td><td>—</td>
+ <td>5 / 1<small></small></td>
+ <td class="reason">分片最高值与项目表一致，保留原分片。 缺逐栋记录的分片按裙房或低区示意。<small>助教层数（建筑1203） 32 层（B04）　·　B04 B05　·　机器学习 B5 为 96 m</small></td></tr><tr id="WS_32702" class="plain fill hold" data-gap="0" data-h="135" data-add="1">
+ <td><a href="index.html#id=WS_32702&amp;view=height">上海金虹桥商场 ↗</a><small>WS_32702　·　AR63</small></td>
+ <td><span>一致</span></td><td>135</td><td>135</td><td><strong>135</strong></td><td>0</td><td>—</td>
+ <td>3 / 1<small>1 片占位</small></td>
+ <td class="reason">B02 为唯一高层分片，原记录 28 层，项目估高按 30 层。 缺逐栋记录的分片按裙房或低区示意。 1 片仅作单层占位。<small>师门塔楼层原文（参照） 30 层　·　B02　·　机器学习 B5 为 90 m</small></td></tr><tr id="WS_12270" class="plain fill hold" data-gap="0" data-h="108" data-add="1">
+ <td><a href="index.html#id=WS_12270&amp;view=height">上海汇阳广场 ↗</a><small>WS_12270　·　AR5</small></td>
+ <td><span>一致</span></td><td>108</td><td>108</td><td><strong>108</strong></td><td>0</td><td>—</td>
+ <td>4 / 1<small>1 片占位</small></td>
+ <td class="reason">分片最高值与项目表一致，保留原分片。 缺逐栋记录的分片按裙房或低区示意。 1 片仅作单层占位。<small>助教层数（建筑1203） 24 层（B02）　·　B02　·　机器学习 B5 为 72 m</small></td></tr><tr id="WS_32705" class="plain fill" data-gap="0" data-h="99" data-add="1">
+ <td><a href="index.html#id=WS_32705&amp;view=height">上海百联滨江购物中心 ↗</a><small>WS_32705　·　AR64</small></td>
+ <td><span>一致</span></td><td>99</td><td>99</td><td><strong>99</strong></td><td>0</td><td>—</td>
+ <td>4 / 1<small></small></td>
+ <td class="reason">分片最高值与项目表一致，保留原分片。 缺逐栋记录的分片按裙房或低区示意。<small>助教层数（建筑1203） 22 层（B02）　·　B02　·　机器学习 B5 为 66 m</small></td></tr><tr id="WS_52254" class="plain fill" data-gap="0" data-h="54" data-add="1">
+ <td><a href="index.html#id=WS_52254&amp;view=height">上海南洋1931 ↗</a><small>WS_52254　·　AR74</small></td>
+ <td><span>一致</span></td><td>54</td><td>54</td><td><strong>54</strong></td><td>0</td><td>—</td>
+ <td>3 / 1<small></small></td>
+ <td class="reason">GDB 较高轮廓与两块基底相交，采用独立候选面。项目边缘存在位置偏移。 缺逐栋记录的分片按裙房或低区示意。<small>师门塔楼层原文（参照） 12 层　·　G292430　·　机器学习 B5 为 36 m</small></td></tr><tr id="WS_21312" class="plain fill" data-gap="0.0" data-h="49.5" data-add="1">
+ <td><a href="index.html#id=WS_21312&amp;view=height">上海星宝购物中心 ↗</a><small>WS_21312　·　AR16</small></td>
+ <td><span>一致</span></td><td>49.5</td><td>49.5</td><td><strong>49.5</strong></td><td>0</td><td>—</td>
+ <td>3 / 1<small></small></td>
+ <td class="reason">该轮廓跨越 B01 和 B02，覆盖 B02 的大部分。最大面原参照仍可对照。 缺逐栋记录的分片按裙房或低区示意。<small>师门塔楼层原文（参照） 11 层　·　G186403　·　机器学习 B5 为 33 m</small></td></tr><tr id="WS_9653" class="plain fill hold" data-gap="0" data-h="27" data-add="1">
+ <td><a href="index.html#id=WS_9653&amp;view=height">上海中房金谊广场 ↗</a><small>WS_9653　·　AR82</small></td>
+ <td><span>一致</span></td><td>27</td><td>27</td><td><strong>27</strong></td><td>0</td><td>—</td>
+ <td>2 / 1<small>1 片占位</small></td>
+ <td class="reason">B01 为明显主导的商业基底，以 6 层裙房估算，原最大面参照可对照。 缺逐栋记录的分片按裙房或低区示意。 1 片仅作单层占位。<small>师门裙房层原文（参照） 6 层　·　B01　·　机器学习 B5 为 18 m</small></td></tr><tr id="WS_49883" class="plain fill" data-gap="0.0" data-h="22.5" data-add="1">
+ <td><a href="index.html#id=WS_49883&amp;view=height">上海金桥太茂商业广场 ↗</a><small>WS_49883　·　AR67</small></td>
+ <td><span>一致</span></td><td>22.5</td><td>22.5</td><td><strong>22.5</strong></td><td>0</td><td>—</td>
+ <td>2 / 1<small></small></td>
+ <td class="reason">用主体 B01 示意 5 层裙房。原参照来自最大面估值，未核定楼层。 缺逐栋记录的分片按裙房或低区示意。<small>师门裙房层原文（参照） 5 层　·　B01　·　机器学习 B5 为 15 m</small></td></tr><tr id="WS_162" class="plain fill" data-gap="0" data-h="18" data-add="1">
+ <td><a href="index.html#id=WS_162&amp;view=height">上海乐虹坊精致生活广场 ↗</a><small>WS_162　·　AR11</small></td>
+ <td><span>一致</span></td><td>18</td><td>18</td><td><strong>18</strong></td><td>0</td><td>—</td>
+ <td>3 / 1<small></small></td>
+ <td class="reason">分片最高值与项目表一致，保留原分片。 缺逐栋记录的分片按裙房或低区示意。<small>甲/乙层数（选片） 4 层（B01）　·　B01 B02　·　机器学习 B5 为 12 m</small></td></tr><tr id="WS_31589" class="plain" data-gap="0" data-h="270" data-add="0">
+ <td><a href="index.html#id=WS_31589&amp;view=height">上海龙之梦城市生活中心 ↗</a><small>WS_31589　·　AR51</small></td>
+ <td><span>一致</span></td><td>270</td><td>270</td><td><strong>270</strong></td><td>0</td><td>—</td>
+ <td>5 / 0<small></small></td>
+ <td class="reason">分片最高值与项目表一致，保留原分片。<small>助教层数（建筑1203） 60 层（B02）　·　B02　·　机器学习 B5 为 180 m</small></td></tr><tr id="WS_32670" class="plain" data-gap="0" data-h="270" data-add="0">
+ <td><a href="index.html#id=WS_32670&amp;view=height">上海恒隆广场 ↗</a><small>WS_32670　·　AR62</small></td>
+ <td><span>一致</span></td><td>270</td><td>270</td><td><strong>270</strong></td><td>0</td><td>—</td>
+ <td>3 / 0<small></small></td>
+ <td class="reason">分片最高值与项目表一致，保留原分片。<small>助教层数（建筑1203） 60 层（B02）　·　B02　·　机器学习 B5 为 180 m</small></td></tr><tr id="WS_2849" class="plain" data-gap="0" data-h="243" data-add="0">
+ <td><a href="index.html#id=WS_2849&amp;view=height">上海港汇恒隆广场 ↗</a><small>WS_2849　·　AR30</small></td>
+ <td><span>一致</span></td><td>243</td><td>243</td><td><strong>243</strong></td><td>0</td><td>—</td>
+ <td>6 / 0<small></small></td>
+ <td class="reason">分片最高值与项目表一致，保留原分片。<small>助教层数（建筑1203） 54 层（B04）　·　B04 B05　·　机器学习 B5 为 162 m</small></td></tr><tr id="WS_31407" class="plain" data-gap="0.0" data-h="229.5" data-add="0">
+ <td><a href="index.html#id=WS_31407&amp;view=height">上海兴业太古汇 ↗</a><small>WS_31407　·　AR41</small></td>
+ <td><span>一致</span></td><td>229.5</td><td>229.5</td><td><strong>229.5</strong></td><td>0</td><td>—</td>
+ <td>7 / 0<small></small></td>
+ <td class="reason">分片最高值与项目表一致，保留原分片。<small>助教层数（建筑1203） 51 层（B03）　·　B03　·　机器学习 B5 为 153 m</small></td></tr><tr id="WS_32447" class="plain" data-gap="0" data-h="180" data-add="0">
+ <td><a href="index.html#id=WS_32447&amp;view=height">上海BFC外滩金融中心 ↗</a><small>WS_32447　·　AR61</small></td>
+ <td><span>一致</span></td><td>180</td><td>180</td><td><strong>180</strong></td><td>0</td><td>—</td>
+ <td>10 / 0<small></small></td>
+ <td class="reason">资料指向南端双塔。采用南侧两个独立方形轮廓，各按 180 米展示，平面位置待核。<small>南端双塔各 180 米　·　B0610416 B0610417　·　机器学习 B5 为 117 m</small><small><a target="_blank" rel="noopener noreferrer" href="https://www.bfcsh.com/index.php?a=show&amp;c=Office&amp;id=1&amp;language=zh&amp;m=Mobile">项目官网 ↗</a>　<a target="_blank" rel="noopener noreferrer" href="https://www.lezubangong.com/loupan/l1330">双塔楼层 ↗</a></small></td></tr><tr id="WS_31480" class="plain" data-gap="0.0" data-h="157.5" data-add="0">
+ <td><a href="index.html#id=WS_31480&amp;view=height">上海湖滨道购物中心 ↗</a><small>WS_31480　·　AR47</small></td>
+ <td><span>一致</span></td><td>157.5</td><td>157.5</td><td><strong>157.5</strong></td><td>0</td><td>—</td>
+ <td>2 / 0<small></small></td>
+ <td class="reason">补充底图中独立的矩形轮廓与 B01 部分重叠。未把整个商业裙房作为高层。<small>师门塔楼层原文（参照） 35 层　·　B0610787　·　机器学习 B5 为 105 m</small></td></tr><tr id="WS_31401" class="plain" data-gap="0.0" data-h="148.5" data-add="0">
+ <td><a href="index.html#id=WS_31401&amp;view=height">上海五角场合生汇 ↗</a><small>WS_31401　·　AR39</small></td>
+ <td><span>一致</span></td><td>148.5</td><td>148.5</td><td><strong>148.5</strong></td><td>0</td><td>—</td>
+ <td>4 / 0<small></small></td>
+ <td class="reason">西南侧办公楼与东北侧酒店分别匹配合生国际中心、凯悦酒店点位。办公楼公开资料约 180 米，图按课程表 148.5 米。酒店参照 23 层估高。<small>师门塔楼层原文（参照） 33 层　·　B0610854 B0610855　·　机器学习 B5 为 99 m</small><small><a target="_blank" rel="noopener noreferrer" href="https://www.zubanban.com/fang/2859">项目实景 ↗</a>　<a target="_blank" rel="noopener noreferrer" href="https://sh-gov-open-doc.oss-cn-shanghai.aliyuncs.com/1108QZ/09c469ae-a55b-463f-990a-960be47c43db.pdf#page=51">办公塔资料 ↗</a>　<a target="_blank" rel="noopener noreferrer" href="https://www.biwuke.com/jwdyh/fuwuinfo/48.html">酒店资料 ↗</a></small></td></tr><tr id="WS_11033" class="plain" data-gap="0" data-h="144" data-add="0">
+ <td><a href="index.html#id=WS_11033&amp;view=height">上海汇暻生活广场 ↗</a><small>WS_11033　·　AR4</small></td>
+ <td><span>一致</span></td><td>144</td><td>144</td><td><strong>144</strong></td><td>0</td><td>—</td>
+ <td>7 / 0<small></small></td>
+ <td class="reason">分片最高值与项目表一致，保留原分片。<small>助教层数（建筑1203） 32 层（B04）　·　B04　·　机器学习 B5 为 96 m</small></td></tr><tr id="WS_31470" class="plain" data-gap="0" data-h="144" data-add="0">
+ <td><a href="index.html#id=WS_31470&amp;view=height">上海尚嘉中心 ↗</a><small>WS_31470　·　AR43</small></td>
+ <td><span>一致</span></td><td>144</td><td>144</td><td><strong>144</strong></td><td>0</td><td>—</td>
+ <td>2 / 0<small></small></td>
+ <td class="reason">分片最高值与项目表一致，保留原分片。<small>助教层数（建筑1203） 32 层（B02）　·　B02　·　机器学习 B5 为 96 m</small></td></tr><tr id="WS_31801" class="plain" data-gap="0" data-h="144" data-add="0">
+ <td><a href="index.html#id=WS_31801&amp;view=height">上海星荟中心 ↗</a><small>WS_31801　·　AR55</small></td>
+ <td><span>一致</span></td><td>144</td><td>144</td><td><strong>144</strong></td><td>0</td><td>—</td>
+ <td>3 / 0<small></small></td>
+ <td class="reason">分片最高值与项目表一致，保留原分片。<small>甲/乙层数（选片） 32 层（B02）　·　B02 B03　·　机器学习 B5 为 96 m</small></td></tr><tr id="WS_60965" class="plain" data-gap="0.0" data-h="139.5" data-add="0">
+ <td><a href="index.html#id=WS_60965&amp;view=height">上海ist艾尚天地 ↗</a><small>WS_60965　·　AR75</small></td>
+ <td><span>一致</span></td><td>139.5</td><td>139.5</td><td><strong>139.5</strong></td><td>0</td><td>—</td>
+ <td>5 / 0<small></small></td>
+ <td class="reason">分片最高值与项目表一致，保留原分片。<small>助教层数（建筑1203） 31 层（B03）　·　B03　·　机器学习 B5 为 93 m</small></td></tr><tr id="WS_32099" class="plain" data-gap="0" data-h="135" data-add="0">
+ <td><a href="index.html#id=WS_32099&amp;view=height">上海百盛优客城市广场（天山店） ↗</a><small>WS_32099　·　AR57</small></td>
+ <td><span>一致</span></td><td>135</td><td>135</td><td><strong>135</strong></td><td>0</td><td>—</td>
+ <td>5 / 0<small></small></td>
+ <td class="reason">分片最高值与项目表一致，保留原分片。<small>助教层数（建筑1203） 30 层（B04）　·　B04 B05　·　机器学习 B5 为 90 m</small></td></tr><tr id="WS_48498" class="plain" data-gap="0" data-h="135" data-add="0">
+ <td><a href="index.html#id=WS_48498&amp;view=height">龙湖上海宝山天街 ↗</a><small>WS_48498　·　AR66</small></td>
+ <td><span>一致</span></td><td>135</td><td>135</td><td><strong>135</strong></td><td>0</td><td>—</td>
+ <td>3 / 0<small></small></td>
+ <td class="reason">替代范围内采用 B0242339 和 G163646 两处独立候选。参考组内 23 至 30 层区间，第二栋按下限示意。北区其余楼栋未确认，未扩张项目边界。 使用上版替代基底。<small>师门塔楼层原文（参照） 30 层　·　B0242339　·　机器学习 B5 为 90 m</small></td></tr><tr id="WS_5046" class="plain" data-gap="0" data-h="126" data-add="0">
+ <td><a href="index.html#id=WS_5046&amp;view=height">上海五月花生活广场 ↗</a><small>WS_5046　·　AR69</small></td>
+ <td><span>一致</span></td><td>126</td><td>126</td><td><strong>126</strong></td><td>0</td><td>—</td>
+ <td>7 / 0<small></small></td>
+ <td class="reason">分片最高值与项目表一致，保留原分片。<small>助教层数（建筑1203） 28 层（B04）　·　B04　·　机器学习 B5 为 84 m</small></td></tr><tr id="WS_32036" class="plain" data-gap="0.0" data-h="121.5" data-add="0">
+ <td><a href="index.html#id=WS_32036&amp;view=height">上海百联徐汇商业广场 ↗</a><small>WS_32036　·　AR56</small></td>
+ <td><span>一致</span></td><td>121.5</td><td>121.5</td><td><strong>121.5</strong></td><td>0</td><td>—</td>
+ <td>3 / 0<small></small></td>
+ <td class="reason">分片最高值与项目表一致，保留原分片。<small>助教层数（建筑1203） 27 层（B02）　·　B02　·　机器学习 B5 为 81 m</small></td></tr><tr id="WS_26020" class="plain" data-gap="0" data-h="117" data-add="0">
+ <td><a href="index.html#id=WS_26020&amp;view=height">上海利通广场 ↗</a><small>WS_26020　·　AR24</small></td>
+ <td><span>一致</span></td><td>117</td><td>117</td><td><strong>117</strong></td><td>0</td><td>—</td>
+ <td>2 / 0<small></small></td>
+ <td class="reason">分片最高值与项目表一致，保留原分片。<small>助教层数（建筑1203） 26 层（B02）　·　B02　·　机器学习 B5 为 78 m</small></td></tr><tr id="WS_19684" class="plain" data-gap="0.0" data-h="112.5" data-add="0">
+ <td><a href="index.html#id=WS_19684&amp;view=height">上海我格广场 ↗</a><small>WS_19684　·　AR15</small></td>
+ <td><span>一致</span></td><td>112.5</td><td>112.5</td><td><strong>112.5</strong></td><td>0</td><td>—</td>
+ <td>3 / 0<small></small></td>
+ <td class="reason">分片最高值与项目表一致，保留原分片。<small>助教层数（建筑1203） 25 层（B02）　·　B02　·　机器学习 B5 为 75 m</small></td></tr><tr id="WS_32149" class="plain" data-gap="0.0" data-h="112.5" data-add="0">
+ <td><a href="index.html#id=WS_32149&amp;view=height">上海宝地广场 ↗</a><small>WS_32149　·　AR59</small></td>
+ <td><span>一致</span></td><td>112.5</td><td>112.5</td><td><strong>112.5</strong></td><td>0</td><td>—</td>
+ <td>5 / 0<small></small></td>
+ <td class="reason">A、B 座楼宇点分别落在 B02 和 B03 内。公开介绍两座均 25 层，按表中高度示意。<small>师门塔楼层原文（参照） 25 层　·　B02 B03　·　机器学习 B5 为 75 m</small><small><a target="_blank" rel="noopener noreferrer" href="https://news.focus.cn/sh/2012-12-13/2637380.html">双塔楼层 ↗</a></small></td></tr><tr id="WS_25868" class="plain" data-gap="0" data-h="108" data-add="0">
+ <td><a href="index.html#id=WS_25868&amp;view=height">上海汇京国际广场 ↗</a><small>WS_25868　·　AR23</small></td>
+ <td><span>一致</span></td><td>108</td><td>108</td><td><strong>108</strong></td><td>0</td><td>—</td>
+ <td>2 / 0<small></small></td>
+ <td class="reason">分片最高值与项目表一致，保留原分片。<small>助教层数（建筑1203） 24 层（B02）　·　B02　·　机器学习 B5 为 72 m</small></td></tr><tr id="WS_26380" class="plain" data-gap="0" data-h="108" data-add="0">
+ <td><a href="index.html#id=WS_26380&amp;view=height">上海黄浦绿地缤纷城 ↗</a><small>WS_26380　·　AR26</small></td>
+ <td><span>一致</span></td><td>108</td><td>108</td><td><strong>108</strong></td><td>0</td><td>—</td>
+ <td>12 / 0<small></small></td>
+ <td class="reason">分片最高值与项目表一致，保留原分片。<small>助教层数（建筑1203） 24 层（B08）　·　B08　·　机器学习 B5 为 72 m</small></td></tr><tr id="WS_29374" class="plain" data-gap="0" data-h="90" data-add="0">
+ <td><a href="index.html#id=WS_29374&amp;view=height">上海丁香国际商业中心 ↗</a><small>WS_29374　·　AR34</small></td>
+ <td><span>一致</span></td><td>90</td><td>90</td><td><strong>90</strong></td><td>0</td><td>—</td>
+ <td>4 / 0<small></small></td>
+ <td class="reason">分片最高值与项目表一致，保留原分片。<small>助教层数（建筑1203） 20 层（B03）　·　B03 B04　·　机器学习 B5 为 60 m</small></td></tr><tr id="WS_51531" class="plain" data-gap="0.0" data-h="76.5" data-add="0">
+ <td><a href="index.html#id=WS_51531&amp;view=height">上海大宁音乐广场 ↗</a><small>WS_51531　·　AR70</small></td>
+ <td><span>一致</span></td><td>76.5</td><td>76.5</td><td><strong>76.5</strong></td><td>0</td><td>—</td>
+ <td>10 / 0<small></small></td>
+ <td class="reason">分片最高值与项目表一致，保留原分片。<small>助教层数（建筑1203） 17 层（B03）　·　B03　·　机器学习 B5 为 51 m</small></td></tr><tr id="WS_51684" class="plain" data-gap="0" data-h="63" data-add="0">
+ <td><a href="index.html#id=WS_51684&amp;view=height">上海LCM置汇旭辉广场 ↗</a><small>WS_51684　·　AR72</small></td>
+ <td><span>一致</span></td><td>63</td><td>63</td><td><strong>63</strong></td><td>0</td><td>—</td>
+ <td>6 / 0<small></small></td>
+ <td class="reason">组内记 4 座 14 层办公楼。保留 B03、B04，另按 G644337 与 G644413 两个独立高区候选示意，后者仅部分覆盖 B02，归属待核。<small>助教层数（建筑1203） 14 层（B03）　·　B03 B04　·　机器学习 B5 为 42 m</small></td></tr><tr id="WS_31639" class="plain" data-gap="0" data-h="54" data-add="0">
+ <td><a href="index.html#id=WS_31639&amp;view=height">上海大华虎城嘉年华 ↗</a><small>WS_31639　·　AR53</small></td>
+ <td><span>一致</span></td><td>54</td><td>54</td><td><strong>54</strong></td><td>0</td><td>—</td>
+ <td>4 / 0<small></small></td>
+ <td class="reason">分片最高值与项目表一致，保留原分片。<small>助教层数（建筑1203） 12 层（B04）　·　B04　·　机器学习 B5 为 36 m</small></td></tr><tr id="WS_51950" class="plain" data-gap="0" data-h="54" data-add="0">
+ <td><a href="index.html#id=WS_51950&amp;view=height">上海保利时光里 ↗</a><small>WS_51950　·　AR73</small></td>
+ <td><span>一致</span></td><td>54</td><td>54</td><td><strong>54</strong></td><td>0</td><td>—</td>
+ <td>5 / 0<small></small></td>
+ <td class="reason">分片最高值与项目表一致，保留原分片。<small>助教层数（建筑1203） 12 层（B03）　·　B03 B04　·　机器学习 B5 为 36 m</small></td></tr><tr id="WS_132" class="plain" data-gap="0" data-h="45" data-add="0">
+ <td><a href="index.html#id=WS_132&amp;view=height">上海正大广场 ↗</a><small>WS_132　·　AR8</small></td>
+ <td><span>一致</span></td><td>45</td><td>45</td><td><strong>45</strong></td><td>0</td><td>—</td>
+ <td>1 / 0<small></small></td>
+ <td class="reason">分片最高值与项目表一致，保留原分片。<small>助教层数（建筑1203） 10 层（B01）　·　B01　·　机器学习 B5 为 30 m</small></td></tr><tr id="WS_31691" class="plain" data-gap="0" data-h="45" data-add="0">
+ <td><a href="index.html#id=WS_31691&amp;view=height">上海万嘉商业广场 ↗</a><small>WS_31691　·　AR54</small></td>
+ <td><span>一致</span></td><td>45</td><td>45</td><td><strong>45</strong></td><td>0</td><td>—</td>
+ <td>2 / 0<small></small></td>
+ <td class="reason">万嘉大厦西北门距 B02 约 1 米，按酒店 10 层及商业 3 层示意。项目介绍标高 49.9 米，图按课程表 45 米。<small>师门塔楼层原文（参照） 10 层　·　B02　·　机器学习 B5 为 30 m</small><small><a target="_blank" rel="noopener noreferrer" href="https://house.leju.com/sh/46763/xinxi/">分区资料 ↗</a></small></td></tr><tr id="WS_31628" class="plain" data-gap="0.0" data-h="40.5" data-add="0">
+ <td><a href="index.html#id=WS_31628&amp;view=height">上海百联又一城购物中心 ↗</a><small>WS_31628　·　AR52</small></td>
+ <td><span>一致</span></td><td>40.5</td><td>40.5</td><td><strong>40.5</strong></td><td>0</td><td>—</td>
+ <td>1 / 0<small></small></td>
+ <td class="reason">分片最高值与项目表一致，保留原分片。<small>助教层数（建筑1203） 9 层（B01）　·　B01　·　机器学习 B5 为 27 m</small></td></tr><tr id="WS_27432" class="plain" data-gap="0.0" data-h="22.5" data-add="0">
+ <td><a href="index.html#id=WS_27432&amp;view=height">上海龙阳广场 ↗</a><small>WS_27432　·　AR28</small></td>
+ <td><span>一致</span></td><td>22.5</td><td>22.5</td><td><strong>22.5</strong></td><td>0</td><td>—</td>
+ <td>1 / 0<small></small></td>
+ <td class="reason">项目只含一个主体分片，按裙房 5 层显示。原分片为 4 层，须复核层数。<small>师门裙房层原文（参照） 5 层　·　B01　·　机器学习 B5 为 15 m</small></td></tr><tr id="WS_31394" class="plain" data-gap="0.0" data-h="22.5" data-add="0">
+ <td><a href="index.html#id=WS_31394&amp;view=height">上海百联川沙购物中心 ↗</a><small>WS_31394　·　AR37</small></td>
+ <td><span>一致</span></td><td>22.5</td><td>22.5</td><td><strong>22.5</strong></td><td>0</td><td>—</td>
+ <td>1 / 0<small></small></td>
+ <td class="reason">分片最高值与项目表一致，保留原分片。<small>甲/乙层数（选片） 5 层（B01）　·　B01　·　机器学习 B5 为 15 m</small></td></tr><tr id="WS_50406" class="plain" data-gap="0.0" data-h="22.5" data-add="0">
+ <td><a href="index.html#id=WS_50406&amp;view=height">上海复地活力城 ↗</a><small>WS_50406　·　AR68</small></td>
+ <td><span>一致</span></td><td>22.5</td><td>22.5</td><td><strong>22.5</strong></td><td>0</td><td>—</td>
+ <td>1 / 0<small></small></td>
+ <td class="reason">候选裙房估值与项目表一致。替代基底与实际建筑边界仍需核实。 使用上版替代基底。<small>师门裙房层原文（参照） 5 层　·　裙房　·　机器学习 B5 为 15 m</small></td></tr></tbody></table></section>
+<footer>差值为 BC 表高减去当前界内最高楼板。界外参照不计入界内。点击项目名称打开模型，悬停查看分片依据。
+<details><summary>查看统计范围、建模假设及原始资料</summary>
+按项目编号关联 BC 核查更新版「80家综合体汇总」AR 列及「建筑高度」G 列。2 家采用资料高度，78 家按每层 4.5 米估算。机器学习表 B5 单独列示，沿用原输入。上版指本次复查前桌面 V4 的默认模型，原分片按钮可看更早的基础数据。
+<br>原 GIS 497 片中，两项沿用经核查的替代基底（4 片替换为 2 片）。另有环球港约 0.0017 ㎡ 裁边碎片无可绘轮廓。剩余 494 片均有模型。补绘的 208 片包含 18 个高度未知的单层占位。组内只记录项目层数时，按楼群或裙房示意。体块数不等于独立楼栋数，表高一致不能证明建筑实高或位置准确。
+<br>实体共 515 个，含界外参照 2 个。B 加两位数字为原片，B 加七位数字为周边建筑底层编号，G 加数字为上海 GDB 要素编号。示意轮廓为按位置与尺寸线索拟合。补绘未改面积、容积率、LBS 及机器学习输入。公开资料只在点击时联网。</details></footer>
+</main><script src="app/audit.js"></script></body></html>

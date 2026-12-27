@@ -1,0 +1,61 @@
+:root{--ink:#134e43}
+#legend.city em{font-size:11px}#legend.city i{width:9px;height:9px}
+#work .controls button{padding-inline:12px}
+dialog.wide:has(.ml){width:min(760px,96vw)}
+dialog.askdialog{width:min(720px,95vw)}
+.ml,.mlnote,.mlwarn,#ri{font-size:13px;line-height:1.6}
+.ml p,#ri p{margin:7px 0}
+.mlnav,.mltabs,.mlfacts,.shares,.ri-controls,#ri-send,.promptlist,#ri-basket{display:flex;align-items:center;gap:6px}
+.mlnav{justify-content:space-between}
+.mltabs button,.ml .line button,#ri button{padding:5px 10px;font-size:13px}
+.mltabs button[aria-pressed=true]{background:#175d50;color:white}
+.mlfacts{padding:11px 0;margin:12px 0 6px;background:#e2efea;border-radius:8px}
+.mlfacts div{flex:1;padding-left:16px;color:#496a64;font-size:12px}
+.mlfacts strong{display:block;color:var(--ink);font-variant-numeric:tabular-nums;font-size:19px}
+.ml .pager button,#ri .pager button{padding:0;font-size:18px}
+.effects{height:170px}
+.effect{width:100%;display:grid;grid-template-columns:170px 1fr 86px;align-items:center;height:34px;border:0;border-bottom:1px solid #dde7e1;background:none;border-radius:0;padding:0 4px;text-align:left}
+.effect strong{text-align:right;font-variant-numeric:tabular-nums}
+.effect i{position:relative;height:100%;background:linear-gradient(to right,transparent 49.8%,#c6d8d5 49.8%,#c6d8d5 50.2%,transparent 50.2%)}
+.effect i b{position:absolute;top:35%;height:30%;background:#2b8a73;border-radius:2px}
+.mlnote,.mlcompare p,#ri small{font-size:12px;color:#537169}
+.mlcompare{padding:8px 12px;background:#eef4f2}
+.mlcompare p{margin-bottom:0}
+.shares{display:grid;grid-template-columns:1.2fr repeat(4,1fr);gap:3px;font-size:12px}
+.mlwarn,.aiAnswer{background:#f8ecdf;color:#85511e;padding:8px 10px;border-radius:6px}
+#ri-status{color:#126154}#ri-send{margin-top:11px}
+#ri select,#ri input{font:inherit;padding:7px 8px;background:white;color:inherit;border-radius:6px;border:1px solid #bacfc9;min-width:0}
+#ri-mall,#ri-input{flex:1}
+.ri-controls{margin-top:10px}
+#ri-basket{gap:4px;flex-wrap:wrap;margin-top:5px}
+#ri-basket button{padding:2px 5px;color:#236e60;font-size:11px}
+#ri-body{padding:14px 0;overflow-wrap:anywhere}
+#ri-body .empty{padding:18px 15px;background:#e6f1ec;border-radius:8px}
+#ri-body .userq{color:#57736f;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#ri h3{font-size:17px;margin:4px 0 8px}
+#ri .reply{display:flex;justify-content:space-between;text-align:left;white-space:normal;align-items:center;width:100%;margin:4px 0;padding:9px 12px;border-color:#c8dcd3;gap:6px}
+.reply b{font-variant-numeric:tabular-nums}
+.aiAnswer{background:#e4f2ed;color:var(--ink);margin:4px 0}
+@media(max-width:1190px){#work .controls button{padding:7px 8px;font-size:12px}.head{gap:8px}nav{gap:3px}.searchbar{max-width:220px}}
+@media(max-width:1110px){.searchbar{max-width:36px;font-size:0;gap:0;display:block}.searchbar svg{display:block}kbd{display:none}}
+@media(max-width:900px){.logo small{display:none}.logo{font-size:14px}.logo svg{width:26px}nav button{padding-inline:4px;font-size:12px}#work .controls button{padding:6px;font-size:11px}.head{gap:5px;padding-inline:8px}.controls{gap:4px}#legend.city{gap:4px;font-size:10px}}
+@media(max-height:758px){.mlcompare{display:none}.ml .line button{padding-block:2px}.mlfacts{margin:4px 0;padding:6px 0}.ml p{margin:4px 0}}
+@media(max-height:659px),(max-width:559px){.effect{height:29px}.effects{height:87px}.mlcompare{display:none}.mlfacts strong{font-size:15px}.mlfacts div{padding-left:6px}.mlfacts{margin:5px 0;padding:5px 0}.ml,.ml p{font-size:12px}.mlnav,.mltabs{gap:3px}.mltabs button,.ml .line button,#ri button{padding:5px;font-size:11px}.effect{font-size:11px;grid-template-columns:121px 1fr 62px}#ri .line{flex-wrap:wrap;gap:4px}.ri-controls{flex-wrap:wrap}.ri-controls select{padding:4px!important;font-size:12px!important}#ri-mall{min-width:112px!important}.ml .pager button{padding:0}.mlwarn{padding:5px 7px}#ri-body{padding:6px 0}.mlnote{font-size:11px!important}}
+@media(max-width:760px){.logo svg{display:none}.logo{font-size:12px}.head{gap:3px}.controls{gap:2px}.head nav{gap:0}.head nav button{font-size:11px}#work .controls button{padding:5px 4px;font-size:11px}#legend.city{display:grid;grid-template-columns:1fr 1fr;gap:2px 9px}#atlas #measure{bottom:66px}}
+@media(max-width:680px){.head{padding:0 6px}.logo{font-size:12px;letter-spacing:-.4px}.head nav button{font-size:13px}.head .searchbar{padding:3px}#work .controls button{font-size:10px}#legend.city{display:flex;gap:6px}#atlas #measure{bottom:40px}#atlas #legend.city{font-size:9px}#legend.city i{height:6px;width:6px}}
+@media(max-width:390px){.mltabs button{font-size:10px;padding:4px 3px}.mlnav{flex-wrap:wrap}.promptlist{gap:3px}.promptlist button{font-size:10px!important}#ri-mall{flex-basis:100%}.logo{font-size:11px}#work .controls button{padding:5px 3px}}
+@media(max-width:360px){.head .searchbar{display:none}#legend.city{display:grid;grid-template-columns:1fr 1fr}#atlas #measure{bottom:55px}}
+@media(max-height:510px){#modal{padding:5px 10px}.mlnote,.mlcompare{display:none}.dhead{padding-block:5px}}
+@media(min-width:1041px) and (max-width:1110px){.searchbar{flex:0 0 36px}}
+@media(max-width:360px){.head{grid-template-columns:1fr auto}}
+@media(max-width:440px){.bottom button{font-size:12px;padding-inline:2px}.stat{font-size:11px}.stat b{font-size:12px}.help .row{gap:3px}.help .row button{padding:5px 6px;font-size:12px}}
+@media(max-height:660px){.askdialog .dhead{padding:7px 14px}.askdialog #modal{padding:8px 14px}.askdialog #ri-body p{margin-block:4px}.askdialog .reply{padding:6px 10px!important}}
+@media(max-height:570px){.askdialog .promptlist{display:none}}
+@media print{#print .report .panel{break-inside:avoid}}
+#heightCompare{right:21px;top:68px;display:flex;border:1px solid #475e6b;border-radius:7px;overflow:hidden}
+#atlas #heightCompare button{padding:6px 11px;font-size:12px;color:#b6c9cf}
+#atlas #heightCompare button[aria-pressed=true]{background:#2a4c4c;color:#b4f7de}
+.auditLink{display:inline-block;font-weight:600;color:#106650;border-bottom:1px solid #8dcdb5}
+@media(max-width:1040px),(max-height:640px){#heightCompare{right:10px;top:52px}#atlas #heightCompare button{font-size:11px;padding:5px 8px}}
+@media(max-width:680px){#heightCompare{right:6px;top:38px}#atlas #heightCompare button{padding:4px 6px}#atlas #legend{font-size:10px}}
+

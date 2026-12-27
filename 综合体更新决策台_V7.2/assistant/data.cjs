@@ -1,0 +1,12 @@
+global.window=global;
+for(const f of ['dataset','research','evidence','prices','forms'])require('../app/'+f+'.js');
+global.Core=require('../app/engine.js');
+require('../app/decision.js');
+require('../app/actions6.js');
+require('../app/shopEvidence7.js');
+require('../app/shop7.js');
+require('../app/points71.js');
+require('../app/scout71.js');
+require('../app/project72.js');
+require('./engine.js');
+module.exports=global.Retail;
