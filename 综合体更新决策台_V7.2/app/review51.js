@@ -31,7 +31,11 @@ function hit51(d){if(handle72(d))return true;if(d.op6!=null){go6(+d.op6);return 
  if(d.all71!=null){v.all71=!v.all71;if(!v.all71&&!(current71().list[v.pick7]?.stars)){i=focus7();atlas.set(z,i,extra,'focus')}drawSide();return true}
  if(d.back71!=null){one('.vbody').scrollTop=0;one('.rank71[aria-pressed=true]')?.focus({preventScroll:true});return true}
  if(d.pick7!=null){select7(+d.pick7);return true}
- if(d.map7!=null){i=+d.map7;atlas.set(z,i,extra,'focus');return true}
+ if(d.map7!=null){
+  i=+d.map7;
+  many('.res72 button[data-map7]').forEach(row=>row.setAttribute('aria-pressed',String(+row.dataset.map7===i)));
+  atlas.set(z,i,extra,'focus');return true
+ }
  if(d.impact!=null||d.group!=null){const j=+(d.impact??d.group),a=analysis5,items=featureOrder(a.rec).filter(x=>D5.idx(x.k)===j);chooseMetric((items.find(x=>x.value*a.g[j]>0)||items[0]).k);return true}
  if(d.why!=null)v.why=!v.why;
  else if(d.jump52!=null||d.evidence52!=null){const j=+(d.jump52??d.evidence52),t=generate52(analysis5)[j];if(t){v.log=false;selectAction6(t);i=t.k;update('focus');const box=one('.vbody'),item=box.querySelectorAll('[data-strategy]')[j];if(item)box.scrollTop+=item.getBoundingClientRect().top-box.getBoundingClientRect().top}return true}
